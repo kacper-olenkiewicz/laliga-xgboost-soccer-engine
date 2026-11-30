@@ -1,46 +1,10 @@
 [
     {
-        "home": "Valencia",
-        "away": "Osasuna",
-        "p_home": 45.7,
-        "p_draw": 29.2,
-        "p_away": 25.1,
-        "rec": "Ryzykowny mecz",
-        "class": "neutral"
-    },
-    {
-        "home": "La Coruna",
-        "away": "Barcelona",
-        "p_home": 8.1,
-        "p_draw": 11.3,
-        "p_away": 80.6,
-        "rec": "Wygrana Gości",
-        "class": "lose"
-    },
-    {
-        "home": "Celta",
-        "away": "Villarreal",
-        "p_home": 33.1,
-        "p_draw": 28.0,
-        "p_away": 38.9,
-        "rec": "Ryzykowny mecz",
-        "class": "neutral"
-    },
-    {
-        "home": "Sociedad",
-        "away": "Sevilla",
-        "p_home": 45.8,
-        "p_draw": 25.9,
-        "p_away": 28.3,
-        "rec": "Ryzykowny mecz",
-        "class": "neutral"
-    },
-    {
         "home": "Espanol",
         "away": "Getafe",
-        "p_home": 47.3,
+        "p_home": 47.4,
         "p_draw": 30.2,
-        "p_away": 22.5,
+        "p_away": 22.4,
         "rec": "Gospodarz lub Remis",
         "class": "safe"
     }
