@@ -1,41 +1,5 @@
 [
     {
-        "home": "Santander",
-        "away": "La Coruna",
-        "p_home": 40.8,
-        "p_draw": 24.1,
-        "p_away": 35.1,
-        "rec": "Ryzykowny mecz",
-        "class": "neutral"
-    },
-    {
-        "home": "Vallecano",
-        "away": "Levante",
-        "p_home": 55.5,
-        "p_draw": 24.9,
-        "p_away": 19.6,
-        "rec": "Wygrana Gospodarzy",
-        "class": "win"
-    },
-    {
-        "home": "Villarreal",
-        "away": "Sociedad",
-        "p_home": 56.6,
-        "p_draw": 19.4,
-        "p_away": 24.0,
-        "rec": "Wygrana Gospodarzy",
-        "class": "win"
-    },
-    {
-        "home": "Barcelona",
-        "away": "Celta",
-        "p_home": 88.1,
-        "p_draw": 7.3,
-        "p_away": 4.6,
-        "rec": "Wygrana Gospodarzy",
-        "class": "win"
-    },
-    {
         "home": "Osasuna",
         "away": "Elche",
         "p_home": 47.8,
