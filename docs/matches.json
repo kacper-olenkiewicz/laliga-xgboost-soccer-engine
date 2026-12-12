@@ -1,14 +1,5 @@
 [
     {
-        "home": "Elche",
-        "away": "Sevilla",
-        "p_home": 24.1,
-        "p_draw": 27.8,
-        "p_away": 48.1,
-        "rec": "Goście lub Remis",
-        "class": "safe"
-    },
-    {
         "home": "Levante",
         "away": "Alaves",
         "p_home": 35.8,
