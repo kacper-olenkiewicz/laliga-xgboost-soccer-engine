@@ -1,41 +1,5 @@
 [
     {
-        "home": "Levante",
-        "away": "Alaves",
-        "p_home": 35.8,
-        "p_draw": 28.0,
-        "p_away": 36.2,
-        "rec": "Ryzykowny mecz",
-        "class": "neutral"
-    },
-    {
-        "home": "Villarreal",
-        "away": "Vallecano",
-        "p_home": 59.0,
-        "p_draw": 23.1,
-        "p_away": 18.0,
-        "rec": "Wygrana Gospodarzy",
-        "class": "win"
-    },
-    {
-        "home": "Malaga",
-        "away": "Barcelona",
-        "p_home": 4.3,
-        "p_draw": 7.6,
-        "p_away": 88.1,
-        "rec": "Wygrana Gości",
-        "class": "lose"
-    },
-    {
-        "home": "Betis",
-        "away": "Santander",
-        "p_home": 69.8,
-        "p_draw": 16.0,
-        "p_away": 14.2,
-        "rec": "Wygrana Gospodarzy",
-        "class": "win"
-    },
-    {
         "home": "Ath Madrid",
         "away": "Valencia",
         "p_home": 76.0,
