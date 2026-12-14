@@ -1,41 +1,5 @@
 [
     {
-        "home": "Ath Madrid",
-        "away": "Valencia",
-        "p_home": 76.0,
-        "p_draw": 16.0,
-        "p_away": 8.0,
-        "rec": "Wygrana Gospodarzy",
-        "class": "win"
-    },
-    {
-        "home": "La Coruna",
-        "away": "Ath Bilbao",
-        "p_home": 27.0,
-        "p_draw": 28.1,
-        "p_away": 45.0,
-        "rec": "Ryzykowny mecz",
-        "class": "neutral"
-    },
-    {
-        "home": "Sociedad",
-        "away": "Getafe",
-        "p_home": 63.8,
-        "p_draw": 21.3,
-        "p_away": 14.9,
-        "rec": "Wygrana Gospodarzy",
-        "class": "win"
-    },
-    {
-        "home": "Real Madrid",
-        "away": "Osasuna",
-        "p_home": 87.6,
-        "p_draw": 8.0,
-        "p_away": 4.3,
-        "rec": "Wygrana Gospodarzy",
-        "class": "win"
-    },
-    {
         "home": "Espanol",
         "away": "Celta",
         "p_home": 36.3,
