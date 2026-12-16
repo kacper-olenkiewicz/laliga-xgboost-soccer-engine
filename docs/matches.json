@@ -2,18 +2,18 @@
     {
         "home": "Sevilla",
         "away": "Santander",
-        "p_home": 64.9,
-        "p_draw": 17.7,
-        "p_away": 17.4,
+        "p_home": 63.8,
+        "p_draw": 18.5,
+        "p_away": 17.7,
         "rec": "Wygrana Gospodarzy",
         "class": "win"
     },
     {
         "home": "Valencia",
         "away": "Espanol",
-        "p_home": 45.1,
-        "p_draw": 28.1,
-        "p_away": 26.8,
+        "p_home": 45.3,
+        "p_draw": 27.8,
+        "p_away": 26.9,
         "rec": "Ryzykowny mecz",
         "class": "neutral"
     },
@@ -74,9 +74,9 @@
     {
         "home": "La Coruna",
         "away": "Real Madrid",
-        "p_home": 9.9,
-        "p_draw": 15.5,
-        "p_away": 74.5,
+        "p_home": 8.5,
+        "p_draw": 13.8,
+        "p_away": 77.7,
         "rec": "Wygrana Gości",
         "class": "lose"
     },
