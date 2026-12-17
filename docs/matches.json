@@ -20,18 +20,18 @@
     {
         "home": "Osasuna",
         "away": "Villarreal",
-        "p_home": 31.1,
-        "p_draw": 26.8,
-        "p_away": 42.1,
+        "p_home": 30.9,
+        "p_draw": 26.7,
+        "p_away": 42.5,
         "rec": "Ryzykowny mecz",
         "class": "neutral"
     },
     {
         "home": "Barcelona",
         "away": "Sociedad",
-        "p_home": 89.0,
-        "p_draw": 6.4,
-        "p_away": 4.6,
+        "p_home": 89.2,
+        "p_draw": 6.3,
+        "p_away": 4.5,
         "rec": "Wygrana Gospodarzy",
         "class": "win"
     },
@@ -47,9 +47,9 @@
     {
         "home": "Celta",
         "away": "Ath Madrid",
-        "p_home": 24.0,
-        "p_draw": 26.4,
-        "p_away": 49.7,
+        "p_home": 22.8,
+        "p_draw": 26.6,
+        "p_away": 50.6,
         "rec": "Goście lub Remis",
         "class": "safe"
     },
