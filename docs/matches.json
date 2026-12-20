@@ -1,41 +1,5 @@
 [
     {
-        "home": "Sevilla",
-        "away": "Santander",
-        "p_home": 64.0,
-        "p_draw": 18.6,
-        "p_away": 17.4,
-        "rec": "Wygrana Gospodarzy",
-        "class": "win"
-    },
-    {
-        "home": "Valencia",
-        "away": "Espanol",
-        "p_home": 43.1,
-        "p_draw": 28.7,
-        "p_away": 28.2,
-        "rec": "Ryzykowny mecz",
-        "class": "neutral"
-    },
-    {
-        "home": "Osasuna",
-        "away": "Villarreal",
-        "p_home": 29.2,
-        "p_draw": 27.4,
-        "p_away": 43.4,
-        "rec": "Ryzykowny mecz",
-        "class": "neutral"
-    },
-    {
-        "home": "Barcelona",
-        "away": "Sociedad",
-        "p_home": 86.9,
-        "p_draw": 6.8,
-        "p_away": 6.3,
-        "rec": "Wygrana Gospodarzy",
-        "class": "win"
-    },
-    {
         "home": "Vallecano",
         "away": "Malaga",
         "p_home": 62.7,
