@@ -1,50 +1,5 @@
 [
     {
-        "home": "Vallecano",
-        "away": "Malaga",
-        "p_home": 62.7,
-        "p_draw": 22.1,
-        "p_away": 15.2,
-        "rec": "Wygrana Gospodarzy",
-        "class": "win"
-    },
-    {
-        "home": "Celta",
-        "away": "Ath Madrid",
-        "p_home": 22.9,
-        "p_draw": 25.7,
-        "p_away": 51.4,
-        "rec": "Goście lub Remis",
-        "class": "safe"
-    },
-    {
-        "home": "Alaves",
-        "away": "Elche",
-        "p_home": 54.0,
-        "p_draw": 25.6,
-        "p_away": 20.4,
-        "rec": "Gospodarz lub Remis",
-        "class": "safe"
-    },
-    {
-        "home": "Getafe",
-        "away": "Levante",
-        "p_home": 39.8,
-        "p_draw": 31.1,
-        "p_away": 29.1,
-        "rec": "Ryzykowny mecz",
-        "class": "neutral"
-    },
-    {
-        "home": "La Coruna",
-        "away": "Real Madrid",
-        "p_home": 7.8,
-        "p_draw": 12.9,
-        "p_away": 79.2,
-        "rec": "Wygrana Gości",
-        "class": "lose"
-    },
-    {
         "home": "Ath Bilbao",
         "away": "Betis",
         "p_home": 51.0,
